@@ -1,1 +1,1 @@
-* [Introduction](Introduction.md)
+* [Introduction](wiki/Introduction)
