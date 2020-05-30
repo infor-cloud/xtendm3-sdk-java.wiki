@@ -1,5 +1,6 @@
-Since: `0.1.0`  
-Context: Any
+**Since**:`0.1.0`  
+**Context**:Any
+
 ---
 ## Description
 This API is provides capabilities for logging information with different severity level from INFO to ERROR. The

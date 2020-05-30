@@ -1,5 +1,6 @@
-Since: `0.2.0`  
-Context: Any
+**Since**:`0.2.0`  
+**Context**:Any
+
 ---
 ## Description
 Session API provides methods for interacting with current session. One of the main usages of this API is a a key-value 
