@@ -1,1 +1,1 @@
-* [Introduction](Introduction)
+* [Introduction](https://github.com/infor-cloud/xtendm3-sdk-java/wiki/Introduction)
