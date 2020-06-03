@@ -4,7 +4,6 @@
 ---
 ## Description
 
-
 ## Features
 
 ## Considerations and Guidelines

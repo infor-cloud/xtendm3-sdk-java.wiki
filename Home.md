@@ -1,3 +1,10 @@
+
+## Important Note
+This wiki is not maintained anymore. The documentation has moved to XtendM3 Homepage. Please visit the homepage for more 
+details.
+
+https://infor-cloud.github.io/xtendm3/
+
 ## Why XtendM3?
 XtendM3 is an extensibility tool targeted for modifying and extending M3 Business in M3 Cloud Edition. For M3 there are
 different extensibility tools e.g. Mongoose, H5 Script, H5 SDK, etc. but the lack of capabilities for changing the 
